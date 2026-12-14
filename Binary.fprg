@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Binary"/>
+        <attribute name="authors" value="ANUBIS"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 07:53:39 PM"/>
+        <attribute name="created" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA2OjQzOjQwIFBNOzI4MjA="/>
+        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA3OjUzOjM5IFBNOzE7MjkzOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="item" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="r" type="Integer" array="False" size=""/>
+            <declare name="bits" type="String" array="False" size=""/>
+            <output expression="&quot;What do you want to do? 1. Decimal to BInary. 2. Binary to Decimal. 3. Exit.(Now only (1) is available)&quot;" newline="True"/>
+            <input variable="item"/>
+            <output expression="&quot;Print number: &quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="bits" expression="&quot; &quot;"/>
+            <do expression="n &gt; 0">
+                <assign variable="r" expression="n % 2"/>
+                <assign variable="bits" expression="ToString(r) &amp; bits"/>
+                <assign variable="n" expression="(n - r) / 2"/>
+            </do>
+            <output expression="&quot;Binary:&quot; &amp; bits" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
