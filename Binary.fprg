@@ -4,10 +4,10 @@
         <attribute name="name" value="Binary"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-15 03:54:21 "/>
+        <attribute name="saved" value="2026-12-15 05:47:15 PM"/>
         <attribute name="created" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA2OjQzOjQwIFBNOzI4MjA="/>
-        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA3OjUzOjM5IFBNOzE7MjkzOA=="/>
         <attribute name="edited" value="TnVyaXRkaW5vdi1UZW11cmJlaztQQy0xMzsyMDI2LTEyLTE1OyIwMzo1NDoyMSAiOzI7MzU0MA=="/>
+        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE1OzA1OjQ3OjE1IFBNOzI7MjkzNQ=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -20,16 +20,16 @@
             <declare name="digit" type="Integer" array="False" size=""/>
             <declare name="dec" type="Integer" array="False" size=""/>
             <declare name="ok" type="Boolean" array="False" size=""/>
-            <output expression="&quot;What do you want to do? 1. Decimal to BInary. 2. Binary to Decimal. 3. Exit.(Now only (1) is available)&quot;" newline="True"/>
+            <output expression="&quot;&#1063;&#1090;&#1086; &#1074;&#1099; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1089;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100;? 1. &#1048;&#1079; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1081; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1099; &#1074; &#1076;&#1074;&#1086;&#1080;&#1095;&#1085;&#1091;&#1102;. 2. &#1048;&#1079; &#1076;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1081; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1099; &#1074; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1091;&#1102;. 3. &#1042;&#1099;&#1093;&#1086;&#1076;.&quot;" newline="True"/>
             <input variable="item"/>
             <while expression="item != 0">
                 <if expression="item == 1">
                     <then>
-                        <output expression="&quot;Print number: &quot;" newline="True"/>
+                        <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077;: &quot;" newline="True"/>
                         <input variable="n"/>
                         <if expression="n &lt; 0">
                             <then>
-                                <output expression="&quot;Wrong number!&quot;" newline="True"/>
+                                <output expression="&quot;&#1053;&#1077;&#1087;&#1088;&#1072;&#1074;&#1080;&#1083;&#1100;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;!&quot;" newline="True"/>
                             </then>
                             <else>
                                 <assign variable="bits" expression="&quot; &quot;"/>
@@ -38,13 +38,14 @@
                                     <assign variable="bits" expression="ToString(r) &amp; bits"/>
                                     <assign variable="n" expression="(n - r) / 2"/>
                                 </do>
-                                <output expression="&quot;Binary:&quot; &amp; bits" newline="True"/>
+                                <output expression="&quot;&#1044;&#1074;&#1091;&#1080;&#1095;&#1085;&#1099;&#1081;:&quot; &amp; bits" newline="True"/>
                             </else>
                         </if>
                     </then>
                     <else>
                         <if expression="item == 2">
                             <then>
+                                <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077;: &quot;" newline="True"/>
                                 <input variable="n"/>
                                 <assign variable="weight" expression="1"/>
                                 <assign variable="dec" expression="0"/>
@@ -63,19 +64,20 @@
                                 </while>
                                 <if expression="ok">
                                     <then>
-                                        <output expression="&quot;Decimal: &quot; &amp; dec" newline="True"/>
+                                        <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1099;&#1095;&#1085;&#1099;&#1081;: &quot; &amp; dec" newline="True"/>
                                     </then>
                                     <else>
-                                        <output expression="&quot;It is not binary&quot;" newline="True"/>
+                                        <output expression="&quot;&#1069;&#1090;&#1086; &#1085;&#1077; &#1076;&#1074;&#1086;&#1080;&#1095;&#1085;&#1099;&#1081;&quot;" newline="True"/>
                                     </else>
                                 </if>
                             </then>
                             <else>
-                                <output expression="&quot;Thank you!&quot;" newline="True"/>
+                                <output expression="&quot;&#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086;!&quot;" newline="True"/>
                             </else>
                         </if>
                     </else>
                 </if>
+                <output expression="&quot;&#1063;&#1090;&#1086; &#1074;&#1099; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1089;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100;? 1. &#1048;&#1079; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1081; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1099; &#1074; &#1076;&#1074;&#1086;&#1080;&#1095;&#1085;&#1091;&#1102;. 2. &#1048;&#1079; &#1076;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1081; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1099; &#1074; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1091;&#1102;. 3. &#1042;&#1099;&#1093;&#1086;&#1076;.&quot;" newline="True"/>
                 <input variable="item"/>
             </while>
         </body>
