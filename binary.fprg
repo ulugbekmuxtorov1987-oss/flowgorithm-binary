@@ -4,10 +4,10 @@
         <attribute name="name" value="Binary"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 01:09:00 PM"/>
+        <attribute name="saved" value="2026-12-17 08:58:38 PM"/>
         <attribute name="created" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA2OjQzOjQwIFBNOzI4MjA="/>
         <attribute name="edited" value="TnVyaXRkaW5vdi1UZW11cmJlaztQQy0xMzsyMDI2LTEyLTE1OyIwMzo1NDoyMSAiOzI7MzU0MA=="/>
-        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE2OzAxOjA5OjAwIFBNOzM7MjkyNQ=="/>
+        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE3OzA4OjU4OjM4IFBNOzQ7Mjk0OQ=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -32,13 +32,13 @@
                         <input variable="n"/>
                         <if expression="n &lt; 0">
                             <then>
-                                <output expression="&quot;&#1053;&#1077;&#1087;&#1088;&#1072;&#1074;&#1080;&#1083;&#1100;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;!&quot;" newline="True"/>
+                                <output expression="&quot;&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1085;&#1077;&#1086;&#1090;&#1088;&#1080;&#1094;&#1072;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1077; &#1095;&#1080;&#1089;&#1083;&#1072;&quot;" newline="True"/>
                             </then>
                             <else>
                                 <assign variable="bits" expression="&quot;&quot;"/>
                                 <do expression="n &gt; 0">
                                     <assign variable="r" expression="n % 2"/>
-                                    <assign variable="bits" expression="ToString(r) &amp; bits"/>
+                                    <assign variable="bits" expression="r &amp; bits"/>
                                     <assign variable="n" expression="(n - r) / 2"/>
                                 </do>
                                 <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
