@@ -4,10 +4,10 @@
         <attribute name="name" value="Binary"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 08:58:38 PM"/>
+        <attribute name="saved" value="2026-12-20 07:23:21 PM"/>
         <attribute name="created" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE0OzA2OjQzOjQwIFBNOzI4MjA="/>
         <attribute name="edited" value="TnVyaXRkaW5vdi1UZW11cmJlaztQQy0xMzsyMDI2LTEyLTE1OyIwMzo1NDoyMSAiOzI7MzU0MA=="/>
-        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTE3OzA4OjU4OjM4IFBNOzQ7Mjk0OQ=="/>
+        <attribute name="edited" value="QU5VQklTO0RFU0tUT1AtVkhCUUZONzsyMDI2LTEyLTIwOzA3OjIzOjIxIFBNOzU7MjkyNw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -16,8 +16,8 @@
             <declare name="n" type="Integer" array="False" size=""/>
             <declare name="r" type="Integer" array="False" size=""/>
             <declare name="bits" type="String" array="False" size=""/>
-            <declare name="weight" type="Integer" array="False" size=""/>
             <declare name="digit" type="Integer" array="False" size=""/>
+            <declare name="weight" type="Integer" array="False" size=""/>
             <declare name="dec" type="Integer" array="False" size=""/>
             <declare name="ok" type="Boolean" array="False" size=""/>
             <output expression="&quot;&#1063;&#1090;&#1086; &#1074;&#1099; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1089;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100;?&quot;" newline="True"/>
@@ -86,7 +86,7 @@
                 <output expression="&quot;0. &#1042;&#1099;&#1093;&#1086;&#1076;.&quot;" newline="True"/>
                 <input variable="item"/>
             </while>
-            <output expression="&quot;&#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086;!&quot;" newline="True"/>
+            <output expression="&quot;&#1044;&#1086; &#1089;&#1074;&#1080;&#1076;&#1072;&#1085;&#1080;&#1077;!&quot;" newline="True"/>
         </body>
     </function>
 </flowgorithm>
